@@ -1,0 +1,48 @@
+Aug 11 14:22:01.433 HYPERVISOR: Release 0.2.17-x86/Windows (tag 2017072410)
+Aug 11 14:22:01.433 HYPERVISOR: Started on IP = 127.0.0.1, TCP port = 57797.
+Aug 11 14:22:01.930 HYPERVISOR: exec_cmd: hypervisor version 
+Aug 11 14:22:01.932 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\nptha\OneDrive\Creative Cloud Files\ATTM\Lab\Lab 2\project-files\dynamips 
+Aug 11 14:22:01.932 GENERAL: working_dir=C:\Users\nptha\OneDrive\Creative Cloud Files\ATTM\Lab\Lab 2\project-files\dynamips
+Aug 11 14:22:01.932 HYPERVISOR: exec_cmd: hypervisor working_dir C:\Users\nptha\OneDrive\Creative Cloud Files\ATTM\Lab\Lab 2\project-files\dynamips\072fc3a9-64a9-417b-8ce4-789a33d3ce74 
+Aug 11 14:22:01.932 GENERAL: working_dir=C:\Users\nptha\OneDrive\Creative Cloud Files\ATTM\Lab\Lab 2\project-files\dynamips\072fc3a9-64a9-417b-8ce4-789a33d3ce74
+Aug 11 14:22:01.932 HYPERVISOR: exec_cmd: vm create R2 2 c3725 
+Aug 11 14:22:01.932 VM: VM R2 created.
+Aug 11 14:22:01.932 HYPERVISOR: exec_cmd: vm set_con_tcp_port R2 5001 
+Aug 11 14:22:01.932 HYPERVISOR: exec_cmd: c3725 get_mac_addr R2 
+Aug 11 14:22:01.932 HYPERVISOR: exec_cmd: vm set_disk0 R2 1 
+Aug 11 14:22:01.932 HYPERVISOR: exec_cmd: vm set_exec_area R2 64 
+Aug 11 14:22:01.932 HYPERVISOR: exec_cmd: vm get_status R2 
+Aug 11 14:22:01.932 HYPERVISOR: exec_cmd: vm set_idle_pc R2 0x60bf8ba0 
+Aug 11 14:22:01.932 HYPERVISOR: exec_cmd: vm set_ios R2 C:/Users/nptha/GNS3/images/IOS/c3725-adventerprisek9-mz124-15.image 
+Aug 11 14:22:01.932 HYPERVISOR: exec_cmd: c3725 set_mac_addr R2 c202.4684.0000 
+Aug 11 14:22:01.932 HYPERVISOR: exec_cmd: vm set_nvram R2 256 
+Aug 11 14:22:01.932 HYPERVISOR: exec_cmd: vm set_ram R2 256 
+Aug 11 14:22:01.932 HYPERVISOR: exec_cmd: vm get_status R2 
+Aug 11 14:22:01.932 HYPERVISOR: exec_cmd: vm slot_add_binding R2 0 16 WIC-2T 
+Aug 11 14:22:02.258 HYPERVISOR: exec_cmd: nio create_udp udp-a6f94bce-9552-464f-b23e-b942a7cc0e85 10004 127.0.0.1 10005 
+Aug 11 14:22:02.522 HYPERVISOR: exec_cmd: vm slot_add_nio_binding R2 0 17 udp-a6f94bce-9552-464f-b23e-b942a7cc0e85 
+Aug 11 14:22:02.522 HYPERVISOR: exec_cmd: vm get_status R2 
+Aug 11 14:22:06.975 HYPERVISOR: exec_cmd: vm create Ghost 0 c3725 
+Aug 11 14:22:06.975 VM: VM Ghost created.
+Aug 11 14:22:06.975 HYPERVISOR: exec_cmd: vm set_ios Ghost C:/Users/nptha/GNS3/images/IOS/c3725-adventerprisek9-mz124-15.image 
+Aug 11 14:22:06.975 HYPERVISOR: exec_cmd: vm set_ghost_status Ghost 1 
+Aug 11 14:22:06.975 HYPERVISOR: exec_cmd: vm set_ghost_file Ghost C:\Users\nptha\OneDrive\Creative Cloud Files\ATTM\Lab\Lab 2\project-files\dynamips\c3725-adventerprisek9-mz124-15.image-256.ghost 
+Aug 11 14:22:06.975 HYPERVISOR: exec_cmd: vm set_ram Ghost 256 
+Aug 11 14:22:06.975 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Aug 11 14:22:06.975 HYPERVISOR: exec_cmd: vm set_config Ghost configs\i0_startup-config.cfg 
+Aug 11 14:22:06.975 HYPERVISOR: exec_cmd: vm start Ghost 
+Aug 11 14:22:07.342 HYPERVISOR: exec_cmd: vm get_status Ghost 
+Aug 11 14:22:07.342 HYPERVISOR: exec_cmd: vm stop Ghost 
+Aug 11 14:22:07.405 VM: VM Ghost shutdown.
+Aug 11 14:22:07.405 HYPERVISOR: exec_cmd: vm extract_config Ghost 
+Aug 11 14:22:07.405 HYPERVISOR: exec_cmd: vm clean_delete Ghost 
+Aug 11 14:22:07.405 VM: VM Ghost destroyed.
+Aug 11 14:22:07.432 HYPERVISOR: exec_cmd: vm set_ghost_status R2 2 
+Aug 11 14:22:07.432 HYPERVISOR: exec_cmd: vm set_ghost_file R2 C:\Users\nptha\OneDrive\Creative Cloud Files\ATTM\Lab\Lab 2\project-files\dynamips\c3725-adventerprisek9-mz124-15.image-256.ghost 
+Aug 11 14:22:07.434 HYPERVISOR: exec_cmd: vm get_status R2 
+Aug 11 14:22:07.434 HYPERVISOR: exec_cmd: vm set_config R2 configs\i2_startup-config.cfg 
+Aug 11 14:22:07.434 HYPERVISOR: exec_cmd: vm start R2 
+Aug 11 14:22:37.744 HYPERVISOR: exec_cmd: vm extract_config R2 
+Aug 11 14:22:37.776 HYPERVISOR: exec_cmd: vm extract_config R2 
+Aug 11 14:27:07.876 HYPERVISOR: exec_cmd: vm extract_config R2 
+Aug 11 14:27:07.891 HYPERVISOR: exec_cmd: vm extract_config R2 
